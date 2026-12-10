@@ -1,0 +1,19 @@
+
+# Environment variables and secret keys
+.env
+.env.*
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.venv/
+
+# Local database
+app_data.db
+
+# Generated student and shared resources
+student_data/
+shared_resources/
